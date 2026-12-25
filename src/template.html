@@ -1,0 +1,131 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#a3202a">
+<meta name="description" content="Mitsingheft zur großen Weihnachtströterei – alle Texte, Infos zu den Liedern und eine Spielecke.">
+<title>Die große Weihnachtströterei – Mitsingheft</title>
+<style>
+{{FONTS}}
+{{CSS}}
+</style></head>
+<body class="mobile">
+{{ICONS}}
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="candle-glow" aria-hidden="true"></div>
+
+<header class="m-cover" id="top">
+  <div class="m-cover__bg" style="background-image:url({{COVER}})"></div>
+  <div class="m-cover__text">
+    <p class="m-vor">Die große</p>
+    <h1 class="m-titel">Weihnachts&shy;tröterei</h1>
+    <p class="m-unter">Familie Ebeling &amp; Freunde spielen auf</p>
+    <p class="m-datum">2. Weihnachtsfeiertag 2026 · abends</p>
+    <p class="m-when" id="when"></p>
+  </div>
+  <div class="cover-fx" id="coverFx" aria-hidden="true"></div>
+  <button class="horn horn--trompete" type="button" data-horn="trompete" aria-label="Trompete spielen"></button>
+  <button class="horn horn--posaune" type="button" data-horn="posaune" aria-label="Posaune spielen"></button>
+  <button class="horn horn--tuba" type="button" data-horn="tuba" aria-label="Tuba spielen"></button>
+  <p class="cover-hint" id="coverHint">Psst … tippt mal auf die Instrumente!</p>
+</header>
+
+<nav class="bar" id="bar" aria-label="Werkzeuge">
+  <button class="bar__btn" type="button" data-open="sheetProg">{{ICO_LIST}}Programm</button>
+  <a class="bar__btn" href="#spielecke">{{ICO_DICE}}Spiele</a>
+  <span class="bar__sp"></span>
+  <button class="bar__icon" type="button" id="darkBtn" aria-label="Kerzenlicht-Modus umschalten">{{ICO_MOON}}</button>
+  <button class="bar__icon" type="button" data-open="sheetSet" aria-label="Ansicht &amp; Einstellungen"><span style="font-family:var(--f-display);font-weight:700;font-size:17px">Aa</span></button>
+  <button class="bar__stars" type="button" id="starBtn" data-open="sheetStars" aria-label="Sternenkarte öffnen">{{ICO_STAR}}<b id="starCount">0</b></button>
+</nav>
+
+<main class="m-main">
+  <section class="m-intro">
+    <p class="m-intro__text">Schön, dass ihr da seid! Alle deutschen Lieder stehen hier mit Text zum Mitsingen,
+    die übrigen Stücke sind zum Zuhören &amp; Mitsummen.</p>
+    <ul class="howto">
+      <li>{{ICO_CHECK}}<span>Nach jedem Stück abhaken und Sterne sammeln</span></li>
+      <li>{{ICO_INFO}}<span>Geschichten zu Liedern, Dichtern &amp; Komponisten</span></li>
+      <li>{{ICO_NOTE}}<span>Zeile antippen = Lesezeichen zum Mitlesen</span></li>
+      <li>{{ICO_DICE}}<span>Spielecke mit Bingo, Quiz &amp; Minispielen</span></li>
+    </ul>
+    <div class="m-btns">
+      <a class="m-btn" href="https://lars277.github.io/weihnachtstroeterei/Liederheft.pdf">{{ICO_DOC}}Heft als PDF</a>
+      <a class="m-btn m-btn--ghost" href="#spielecke">{{ICO_DICE}}Zur Spielecke</a>
+    </div>
+  </section>
+
+{{SONGS}}
+
+  <section class="games" id="spielecke" aria-labelledby="gamesTitle">
+    <div class="games__head">
+      <div class="games__orn" aria-hidden="true">❄&#xFE0E; {{ICO_HEART}} ❄&#xFE0E;</div>
+      <h2 class="games__title" id="gamesTitle">Die Tröterei-Spielecke</h2>
+      <p class="games__sub">Für die Pause, die Heimfahrt – oder heimlich zwischendurch.</p>
+    </div>
+    <div class="games__grid">
+      <button class="tile tile--wide" type="button" data-game="bingo">
+        <span class="tile__emo">🎯</span>
+        <span><span class="tile__name">Tröterei-Bingo</span><br><span class="tile__desc">Für während des Konzerts: Wer zuerst eine Reihe voll hat, ruft leise „Bingo!“.</span><br><span class="tile__best" data-best="bingo"></span></span>
+      </button>
+      <button class="tile" type="button" data-game="quiz"><span class="tile__emo">🧠</span><span class="tile__name">Weihnachtslieder-Quiz</span><span class="tile__desc">10 Fragen für Besserwisser</span><span class="tile__best" data-best="quiz"></span></button>
+      <button class="tile" type="button" data-game="emoji"><span class="tile__emo">🦌🔴👃</span><span class="tile__name">Emoji-Rätsel</span><span class="tile__desc">Welches Lied ist gemeint?</span><span class="tile__best" data-best="emoji"></span></button>
+      <button class="tile" type="button" data-game="luecke"><span class="tile__emo">✍️</span><span class="tile__name">Wie geht’s weiter?</span><span class="tile__desc">Textsicher bis zur letzten Zeile?</span><span class="tile__best" data-best="luecke"></span></button>
+      <button class="tile" type="button" data-game="alter"><span class="tile__emo">🕰️</span><span class="tile__name">Älter oder jünger?</span><span class="tile__desc">Luther gegen Rudolph</span><span class="tile__best" data-best="alter"></span></button>
+      <button class="tile" type="button" data-game="simon"><span class="tile__emo">🎺</span><span class="tile__name">Tröten-Echo</span><span class="tile__desc">Merk dir die Melodie der Kugeln</span><span class="tile__best" data-best="simon"></span></button>
+      <button class="tile" type="button" data-game="catch"><span class="tile__emo">🎶</span><span class="tile__name">Notenfänger</span><span class="tile__desc">Noten fangen, schiefe Töne meiden</span><span class="tile__best" data-best="catch"></span></button>
+    </div>
+    <div class="cookie" id="cookie">
+      <span class="cookie__emo" aria-hidden="true">🍪</span>
+      <div class="cookie__txt"><div class="cookie__name">Plätzchen-Strichliste</div><div class="cookie__msg" id="cookieMsg">Rein statistisch, versteht sich.</div></div>
+      <button class="cookie__btn cookie__btn--minus" type="button" id="cookieMinus" aria-label="Ein Plätzchen weniger">−</button>
+      <span class="cookie__n" id="cookieN" aria-live="polite">0</span>
+      <button class="cookie__btn" type="button" id="cookiePlus" aria-label="Ein Plätzchen mehr">+</button>
+    </div>
+  </section>
+
+  <p class="m-gruss">Mitsingen ausdrücklich erwünscht – schiefe Töne auch.<br>
+  Frohe Weihnachten wünschen Familie Ebeling &amp; Freunde</p>
+  <img class="m-orn" src="{{ORNAMENT}}" alt="">
+  <p class="m-foot">Sterne &amp; Spielstände bleiben nur auf diesem Handy gespeichert. · <a href="#top">Nach oben</a></p>
+</main>
+
+<dialog class="sheet" id="sheetProg" aria-labelledby="progTitle">
+  <div class="sheet__head"><h2 class="sheet__title" id="progTitle">Was heute erklingt</h2><button class="x" type="button" data-close aria-label="Schließen">{{ICO_X}}</button></div>
+  <div class="sheet__body"><ol class="prog" id="progList"></ol>
+    <p class="prog__legend">♥ = Text zum Mitsingen · ♪ = zum Zuhören &amp; Mitsummen</p>
+    <a class="btn btn--ghost prog__games" href="#spielecke" data-close>🎲 Zur Spielecke</a>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="sheetSet" aria-labelledby="setTitle">
+  <div class="sheet__head"><h2 class="sheet__title" id="setTitle">Ansicht</h2><button class="x" type="button" data-close aria-label="Schließen">{{ICO_X}}</button></div>
+  <div class="sheet__body"><div class="set">
+    <div><p class="set__label">Schriftgröße</p>
+      <div class="seg" id="fsSeg">
+        <button type="button" data-fs="0" style="font-size:14px">A</button><button type="button" data-fs="1" style="font-size:17px">A</button><button type="button" data-fs="2" style="font-size:21px">A</button><button type="button" data-fs="3" style="font-size:25px">A</button>
+      </div></div>
+    <div>
+      <button class="tog" type="button" role="switch" data-set="dark"><span class="tog__emo">🕯️</span><span class="tog__txt">Kerzenlicht-Modus<small>Dunkel &amp; augenschonend für die Stube</small></span><span class="tog__sw"></span></button>
+      <button class="tog" type="button" role="switch" data-set="snow"><span class="tog__emo">❄️</span><span class="tog__txt">Schneefall<small>Leise rieselt … über die Seite</small></span><span class="tog__sw"></span></button>
+      <button class="tog" type="button" role="switch" data-set="sound"><span class="tog__emo">🔔</span><span class="tog__txt">Töne in Spielen<small>Bei stummgeschaltetem iPhone bleibt es ohnehin still</small></span><span class="tog__sw"></span></button>
+      <button class="tog" type="button" role="switch" data-set="wake" id="wakeTog"><span class="tog__emo">💡</span><span class="tog__txt">Bildschirm bleibt an<small>Damit beim Singen nichts dunkel wird</small></span><span class="tog__sw"></span></button>
+    </div>
+  </div></div>
+</dialog>
+
+<dialog class="sheet" id="sheetStars" aria-labelledby="starsTitle">
+  <div class="sheet__head"><h2 class="sheet__title" id="starsTitle">Deine Sternenkarte</h2><button class="x" type="button" data-close aria-label="Schließen">{{ICO_X}}</button></div>
+  <div class="sheet__body" id="starsBody"></div>
+</dialog>
+
+<dialog class="game" id="game" aria-labelledby="gameTitle">
+  <div class="game__head"><h2 class="game__title" id="gameTitle"></h2><button class="x" type="button" data-close aria-label="Spiel schließen">{{ICO_X}}</button></div>
+  <div class="game__body" id="gameBody"></div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script type="application/json" id="appData">{{DATA}}</script>
+<script>
+{{JS}}
+</script>
+</body></html>
