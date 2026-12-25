@@ -61,7 +61,8 @@ body.dark .candle-glow { opacity: 1; animation: flicker 3.2s infinite alternate 
 .m-cover__bg { position: absolute; inset: 0; background: #f6efe2 center top / cover no-repeat; transition: filter .6s; }
 body.dark .m-cover { color: #f08a8f; --unter: #f3e6d6; }
 body.dark .m-cover__bg { filter: invert(1) hue-rotate(180deg) saturate(1.25) brightness(.95); }
-body.dark .fly-note { color: #f08a8f; }
+body.dark .fly-note { color: #f08a8f; filter: drop-shadow(0 0 1px #1b1210) drop-shadow(0 0 2px #1b1210) drop-shadow(0 0 4px rgba(27, 18, 16, .9)); }
+body.dark .fly-note--gold { color: #f0c870; }
 body.dark .cover-hint { background: rgba(27, 18, 16, .9); color: #f08a8f; }
 body.dark .m-when { background: #d9545c; }
 body.dark .horn::after { border-color: rgba(240, 138, 143, .6); }
@@ -87,9 +88,12 @@ body.dark .horn::after { border-color: rgba(240, 138, 143, .6); }
 }
 @keyframes twinkle { 0%, 100% { opacity: 0; transform: scale(.4) rotate(0deg); } 50% { opacity: 1; transform: scale(1.1) rotate(45deg); } }
 .fly-note {
-  position: absolute; font-family: var(--f-ui); font-weight: 800; color: #a3202a; line-height: 1;
+  position: absolute; margin: -.5em 0 0 -.5em; color: #a3202a; line-height: 0;
+  filter: drop-shadow(0 0 1px #fbf6ee) drop-shadow(0 0 1.5px #fbf6ee) drop-shadow(0 0 3px rgba(251, 246, 238, .9));
   animation: note-up var(--dur, 3.2s) ease-out forwards; will-change: transform, opacity;
 }
+.fly-note .ico { width: 1em; height: 1em; vertical-align: top; }
+.fly-note--gold { color: #c8952c; }
 @keyframes note-up {
   0% { opacity: 0; transform: translate(0, 0) scale(.5) rotate(0deg); }
   12% { opacity: 1; }
@@ -487,7 +491,7 @@ body.dark .btn { background: var(--accent); }
 
 </style></head>
 <body class="mobile">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.6l2.85 6 6.55.8-4.85 4.55 1.25 6.5L12 17.2l-5.8 3.25 1.25-6.5L2.6 9.4l6.55-.8z"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 110 20 10 10 0 010-20zm1 8h-2v7h2zm0-3.5h-2v2h2z"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="M6.7 8.3L12 13.6l5.3-5.3 1.4 1.4L12 16.4 5.3 9.7z"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M9.5 16.2L5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7z"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M4 5.5h2.5V8H4zm4.5 0H20V8H8.5zM4 10.75h2.5v2.5H4zm4.5 0H20v2.5H8.5zM4 16h2.5v2.5H4zm4.5 0H20v2.5H8.5z"/></symbol><symbol id="i-dice" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5.5 3h13A2.5 2.5 0 0121 5.5v13a2.5 2.5 0 01-2.5 2.5h-13A2.5 2.5 0 013 18.5v-13A2.5 2.5 0 015.5 3zM8 6.3a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4zm8 0a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4zm-4 4a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4zm-4 4a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4zm8 0a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4z"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6.4 5L5 6.4 10.6 12 5 17.6 6.4 19l5.6-5.6 5.6 5.6 1.4-1.4-5.6-5.6L19 6.4 17.6 5 12 10.6z"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-7.4-4.5-9.5-9.1C1 8.4 3.1 4.5 6.9 4.5c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.8 0 5.9 3.9 4.4 7.4C19.4 16.5 12 21 12 21z"/></symbol><symbol id="i-note" viewBox="0 0 24 24"><path d="M9 3.5v10.3a3.6 3.6 0 102 3.2V8.2h6.5V3.5z"/></symbol><symbol id="i-doc" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6 2h8.5L20 7.5V20a2 2 0 01-2 2H6a2 2 0 01-2-2V4a2 2 0 012-2zm7.5 1.8V8.5h4.7zM7 12h10v1.6H7zm0 3.5h10v1.6H7z"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.2 14.6A8.6 8.6 0 019.4 3.8a8.6 8.6 0 1010.8 10.8z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.6l2.85 6 6.55.8-4.85 4.55 1.25 6.5L12 17.2l-5.8 3.25 1.25-6.5L2.6 9.4l6.55-.8z"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 110 20 10 10 0 010-20zm1 8h-2v7h2zm0-3.5h-2v2h2z"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="M6.7 8.3L12 13.6l5.3-5.3 1.4 1.4L12 16.4 5.3 9.7z"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M9.5 16.2L5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7z"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M4 5.5h2.5V8H4zm4.5 0H20V8H8.5zM4 10.75h2.5v2.5H4zm4.5 0H20v2.5H8.5zM4 16h2.5v2.5H4zm4.5 0H20v2.5H8.5z"/></symbol><symbol id="i-dice" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5.5 3h13A2.5 2.5 0 0121 5.5v13a2.5 2.5 0 01-2.5 2.5h-13A2.5 2.5 0 013 18.5v-13A2.5 2.5 0 015.5 3zM8 6.3a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4zm8 0a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4zm-4 4a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4zm-4 4a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4zm8 0a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4z"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6.4 5L5 6.4 10.6 12 5 17.6 6.4 19l5.6-5.6 5.6 5.6 1.4-1.4-5.6-5.6L19 6.4 17.6 5 12 10.6z"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-7.4-4.5-9.5-9.1C1 8.4 3.1 4.5 6.9 4.5c2.1 0 3.6 1.2 5.1 3 1.5-1.8 3-3 5.1-3 3.8 0 5.9 3.9 4.4 7.4C19.4 16.5 12 21 12 21z"/></symbol><symbol id="i-note" viewBox="0 0 24 24"><path d="M9 3.5v10.3a3.6 3.6 0 102 3.2V8.2h6.5V3.5z"/></symbol><symbol id="i-note1" viewBox="0 0 24 24"><path d="M11 2.5h2c.4 2.6 2 3.8 3.6 5.1 1.7 1.4 3 3.2 2.1 6.2-.3-2.3-1.9-3.7-4.1-4.2-.6-.1-1.1-.2-1.6-.2v8.3a3.9 3.4-18 11-2-3V2.5z"/></symbol><symbol id="i-note2" viewBox="0 0 24 24"><path d="M8.4 6.6L20.6 3.4v12.1a3.4 2.9-18 11-2-2.6V8.1L10.4 10.1v8.4a3.4 2.9-18 11-2-2.6z"/></symbol><symbol id="i-doc" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6 2h8.5L20 7.5V20a2 2 0 01-2 2H6a2 2 0 01-2-2V4a2 2 0 012-2zm7.5 1.8V8.5h4.7zM7 12h10v1.6H7zm0 3.5h10v1.6H7z"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.2 14.6A8.6 8.6 0 019.4 3.8a8.6 8.6 0 1010.8 10.8z"/></symbol></svg>
 <canvas id="snow" aria-hidden="true"></canvas>
 <div class="candle-glow" aria-hidden="true"></div>
 
@@ -1070,9 +1074,10 @@ function note(src, big) {
   const [x, y, dir] = SOURCES[src];
   const n = document.createElement('span');
   const cw = coverFx.clientWidth;
-  n.className = 'fly-note'; n.textContent = pick(['♪', '♫', '♩', '♬']);
+  n.className = big && Math.random() < .6 ? 'fly-note fly-note--gold' : 'fly-note';
+  n.innerHTML = ico(Math.random() < .55 ? 'note1' : 'note2');
   n.style.left = x + '%'; n.style.top = y + '%';
-  n.style.fontSize = (cw * (big ? .075 : .055) * (.8 + Math.random() * .5)) + 'px';
+  n.style.fontSize = (cw * (big ? .1 : .07) * (.8 + Math.random() * .45)) + 'px';
   n.style.setProperty('--dx', ((dir || (Math.random() - .5) * 1.2) * cw * (.06 + Math.random() * .1)) + 'px');
   n.style.setProperty('--dy', (-cw * (.18 + Math.random() * .2)) + 'px');
   n.style.setProperty('--rot', ((Math.random() - .5) * 50) + 'deg');

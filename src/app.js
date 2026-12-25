@@ -442,9 +442,10 @@ function note(src, big) {
   const [x, y, dir] = SOURCES[src];
   const n = document.createElement('span');
   const cw = coverFx.clientWidth;
-  n.className = 'fly-note'; n.textContent = pick(['♪', '♫', '♩', '♬']);
+  n.className = big && Math.random() < .6 ? 'fly-note fly-note--gold' : 'fly-note';
+  n.innerHTML = ico(Math.random() < .55 ? 'note1' : 'note2');
   n.style.left = x + '%'; n.style.top = y + '%';
-  n.style.fontSize = (cw * (big ? .075 : .055) * (.8 + Math.random() * .5)) + 'px';
+  n.style.fontSize = (cw * (big ? .1 : .07) * (.8 + Math.random() * .45)) + 'px';
   n.style.setProperty('--dx', ((dir || (Math.random() - .5) * 1.2) * cw * (.06 + Math.random() * .1)) + 'px');
   n.style.setProperty('--dy', (-cw * (.18 + Math.random() * .2)) + 'px');
   n.style.setProperty('--rot', ((Math.random() - .5) * 50) + 'deg');
