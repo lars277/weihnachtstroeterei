@@ -1,0 +1,478 @@
+[
+  {
+    "nr": 1,
+    "title": "Ding Dong! Merrily on High",
+    "type": "tune",
+    "src": "Melodie: Frankreich, 1589 · Text: G. R. Woodward, 1924",
+    "credits": [["Text", "George Ratcliffe Woodward, 1924"], ["Melodie", "„Branle de l’Official“, Tanz aus Thoinot Arbeaus „Orchésographie“, 1589"]],
+    "origin": "England · Frankreich",
+    "fact": "Die Melodie stammt aus einem Tanz-Lehrbuch der Renaissance – ursprünglich wurde dazu also getanzt, nicht gesungen. Das endlos lange „Glo-o-o-o-ria“ ist bis heute der Atem-Test für jeden Chor. Und für jede Tröte.",
+    "emoji": "🔔🔔😄⬆️"
+  },
+  {
+    "nr": 2,
+    "title": "Ihr Kinderlein, kommet",
+    "type": "song",
+    "src": "Text: Christoph von Schmid, 1798",
+    "credits": [["Text", "Christoph von Schmid, 1798"], ["Melodie", "Johann Abraham Peter Schulz, 1794"]],
+    "origin": "Deutschland",
+    "year": 1798,
+    "fact": "Schulz hat die Melodie ursprünglich für ein Frühlingslied geschrieben („Wie reizend, wie wonnig ist alles umher“). Erst Jahrzehnte später fanden Text und Melodie zusammen. Christoph von Schmid war Priester – und einer der erfolgreichsten Kinderbuchautoren seiner Zeit.",
+    "emoji": "🧒🧒🧒👉🛖⭐",
+    "verses": [
+      {"label": "1.", "ref": false, "lines": [
+        {"t": "Ihr Kinderlein, kommet, o kommet doch all!"},
+        {"t": "Zur Krippe her kommet in Bethlehems Stall"},
+        {"t": "und seht, was in dieser hochheiligen Nacht"},
+        {"t": "der Vater im Himmel für Freude uns macht."}
+      ]},
+      {"label": "2.", "ref": false, "lines": [
+        {"t": "O seht in der Krippe im nächtlichen Stall,"},
+        {"t": "seht hier bei des Lichtleins hellglänzendem Strahl"},
+        {"t": "in reinlichen Windeln das himmlische Kind,"},
+        {"t": "viel schöner und holder, als Engel es sind."}
+      ]}
+    ]
+  },
+  {
+    "nr": 3,
+    "title": "Macht hoch die Tür",
+    "type": "song",
+    "src": "Text: Georg Weissel, 1623",
+    "credits": [["Text", "Georg Weissel, Königsberg 1623"], ["Melodie", "Halle, 1704"]],
+    "origin": "Ostpreußen",
+    "year": 1623,
+    "fact": "Der Legende nach versperrte ein reicher Kaufmann namens Sturgis mit einem Tor den Weg, den die Bewohner des Armenhauses zur Kirche nahmen. Pfarrer Weissel zog mit seinem Chor vor das Tor und sang genau dieses Lied – woraufhin Sturgis das Tor öffnen ließ.",
+    "emoji": "🚪⬆️👑",
+    "verses": [
+      {"label": "1.", "ref": false, "lines": [
+        {"t": "Macht hoch die Tür, die Tor macht weit;"},
+        {"t": "es kommt der Herr der Herrlichkeit,"},
+        {"t": "ein König aller Königreich,"},
+        {"t": "ein Heiland aller Welt zugleich,"},
+        {"t": "der Heil und Leben mit sich bringt;"},
+        {"t": "derhalben jauchzt, mit Freuden singt:"},
+        {"t": "Gelobet sei mein Gott,", "ref": true},
+        {"t": "mein Schöpfer reich von Rat.", "ref": true}
+      ]},
+      {"label": "2.", "ref": false, "lines": [
+        {"t": "Er ist gerecht, ein Helfer wert;"},
+        {"t": "Sanftmütigkeit ist sein Gefährt,"},
+        {"t": "sein Königskron ist Heiligkeit,"},
+        {"t": "sein Zepter ist Barmherzigkeit;"},
+        {"t": "all unsre Not zum End er bringt,"},
+        {"t": "derhalben jauchzt, mit Freuden singt:"},
+        {"t": "Gelobet sei mein Gott,", "ref": true},
+        {"t": "mein Heiland groß von Tat.", "ref": true}
+      ]}
+    ]
+  },
+  {
+    "nr": 4,
+    "title": "Kling, Glöckchen, klingelingeling",
+    "type": "song",
+    "src": "Text: Karl Enslin, 1854",
+    "credits": [["Text", "Karl Enslin, 1854"], ["Melodie", "volkstümlich"]],
+    "origin": "Deutschland",
+    "year": 1854,
+    "fact": "Wer bittet hier eigentlich so dringend um Einlass? Das Christkind! Es klingelt mit seinem Glöckchen an der Tür – darum läutet in vielen Familien bis heute ein Glöckchen, bevor die Bescherung beginnt.",
+    "emoji": "🔔🔔🔔🚪🥶",
+    "verses": [
+      {"label": "1.", "ref": false, "lines": [
+        {"t": "Kling, Glöckchen, klingelingeling,", "ref": true},
+        {"t": "kling, Glöckchen, kling!", "ref": true},
+        {"t": "Lasst mich ein, ihr Kinder,"},
+        {"t": "ist so kalt der Winter,"},
+        {"t": "öffnet mir die Türen,"},
+        {"t": "lasst mich nicht erfrieren!"},
+        {"t": "Kling, Glöckchen, klingelingeling,", "ref": true},
+        {"t": "kling, Glöckchen, kling!", "ref": true}
+      ]},
+      {"label": "2.", "ref": false, "lines": [
+        {"t": "Kling, Glöckchen, klingelingeling,", "ref": true},
+        {"t": "kling, Glöckchen, kling!", "ref": true},
+        {"t": "Mädchen, hört, und Bübchen,"},
+        {"t": "macht mir auf das Stübchen,"},
+        {"t": "bring euch viele Gaben,"},
+        {"t": "sollt euch dran erlaben!"},
+        {"t": "Kling, Glöckchen, klingelingeling,", "ref": true},
+        {"t": "kling, Glöckchen, kling!", "ref": true}
+      ]}
+    ]
+  },
+  {
+    "nr": 5,
+    "title": "O Tannenbaum",
+    "type": "song",
+    "src": "Text: Ernst Anschütz, 1824",
+    "credits": [["Text", "Ernst Anschütz, Leipzig 1824"], ["Melodie", "alte Volksweise"]],
+    "origin": "Deutschland",
+    "year": 1824,
+    "fact": "Eine ältere Fassung (August Zarnack, 1819) war ein trauriges Liebeslied: Der Baum ist treu – das Mädchen leider nicht. Die Melodie ist weit gereist: Sie war über 80 Jahre lang die Hymne des US-Bundesstaats Maryland. Kleiner Klugscheißer-Fakt: Tannen haben Nadeln, keine Blätter.",
+    "emoji": "😮🌲💚",
+    "verses": [
+      {"label": "1.", "ref": false, "lines": [
+        {"t": "O Tannenbaum, o Tannenbaum,"},
+        {"t": "wie treu sind deine Blätter!"},
+        {"t": "Du grünst nicht nur zur Sommerzeit,"},
+        {"t": "nein, auch im Winter, wenn es schneit."},
+        {"t": "O Tannenbaum, o Tannenbaum,"},
+        {"t": "wie treu sind deine Blätter!"}
+      ]},
+      {"label": "2.", "ref": false, "lines": [
+        {"t": "O Tannenbaum, o Tannenbaum,"},
+        {"t": "du kannst mir sehr gefallen!"},
+        {"t": "Wie oft hat schon zur Winterszeit"},
+        {"t": "ein Baum von dir mich hoch erfreut!"},
+        {"t": "O Tannenbaum, o Tannenbaum,"},
+        {"t": "du kannst mir sehr gefallen!"}
+      ]}
+    ]
+  },
+  {
+    "nr": 6,
+    "title": "Süßer die Glocken nie klingen",
+    "type": "song",
+    "src": "Text: Friedrich Wilhelm Kritzinger",
+    "credits": [["Text", "Friedrich Wilhelm Kritzinger"], ["Melodie", "Volksweise"]],
+    "origin": "Deutschland",
+    "fact": "Bevor jeder eine Uhr hatte, waren Kirchenglocken die Taktgeber fürs ganze Dorf – und an Heiligabend läuteten sie das Fest ein. Praktisch für Mitsingende: Die fünfte Zeile jeder Strophe wird gleich wiederholt. Wer sie verpasst, hat sofort eine zweite Chance.",
+    "emoji": "🍬🔔🔔👼",
+    "verses": [
+      {"label": "1.", "ref": false, "lines": [
+        {"t": "Süßer die Glocken nie klingen"},
+        {"t": "als zu der Weihnachtszeit;"},
+        {"t": "’s ist, als ob Engelein singen"},
+        {"t": "wieder von Frieden und Freud,"},
+        {"t": "wie sie gesungen in seliger Nacht,"},
+        {"t": "wie sie gesungen in seliger Nacht."},
+        {"t": "Glocken mit heiligem Klang,", "ref": true},
+        {"t": "klingt doch die Erde entlang!", "ref": true}
+      ]},
+      {"label": "2.", "ref": false, "lines": [
+        {"t": "O, wenn die Glocken erklingen,"},
+        {"t": "schnell sie das Christkindlein hört,"},
+        {"t": "tut sich vom Himmel dann schwingen,"},
+        {"t": "eilig hernieder zur Erd,"},
+        {"t": "segnet den Vater, die Mutter, das Kind,"},
+        {"t": "segnet den Vater, die Mutter, das Kind."},
+        {"t": "Glocken mit heiligem Klang,", "ref": true},
+        {"t": "klingt doch die Erde entlang!", "ref": true}
+      ]}
+    ]
+  },
+  {
+    "nr": 7,
+    "title": "Away in a Manger",
+    "type": "tune",
+    "src": "USA, 1885",
+    "credits": [["Text", "anonym, USA 1885"], ["Melodie", "„Mueller“ (James R. Murray, 1887) oder „Cradle Song“ (William J. Kirkpatrick, 1895)"]],
+    "origin": "USA",
+    "year": 1885,
+    "fact": "Lange hieß es „Luther’s Cradle Hymn“ – angeblich hat Martin Luther es für seine Kinder geschrieben. Stimmt nicht: Das Lied ist rund 350 Jahre jünger und kommt aus Amerika. In den USA und in England singt man es sogar zu zwei völlig verschiedenen Melodien.",
+    "emoji": "🐂🌾👶💤"
+  },
+  {
+    "nr": 8,
+    "title": "Drei Haselnüsse für Aschenputtel",
+    "type": "tune",
+    "src": "Filmmusik: Karel Svoboda, 1973",
+    "credits": [["Musik", "Karel Svoboda, 1973"], ["Film", "„Drei Haselnüsse für Aschenputtel“, Regie: Václav Vorlíček (ČSSR/DDR)"]],
+    "origin": "Tschechien · Deutschland",
+    "year": 1973,
+    "fact": "Gedreht wurde unter anderem auf Schloss Moritzburg bei Dresden – dort gibt es jeden Winter eine Ausstellung zum Film. In Norwegen läuft der Film seit 1975 jedes Jahr an Heiligabend im Fernsehen. Komponist Karel Svoboda hat übrigens auch die Titelmelodie der „Biene Maja“ geschrieben.",
+    "emoji": "3️⃣🌰👠👸"
+  },
+  {
+    "nr": 9,
+    "title": "Alle Jahre wieder",
+    "type": "song",
+    "src": "Text: Wilhelm Hey, 1837",
+    "credits": [["Text", "Wilhelm Hey, 1837"], ["Melodie", "Friedrich Silcher, 1842"]],
+    "origin": "Deutschland",
+    "year": 1837,
+    "fact": "Wilhelm Hey war Pfarrer und schrieb viele Verse für Kinder – von ihm stammt auch „Weißt du, wie viel Sternlein stehen?“. Und Friedrich Silcher kennt ihr von der „Loreley“ („Ich weiß nicht, was soll es bedeuten …“).",
+    "emoji": "🔁📅👶✨",
+    "verses": [
+      {"label": "1.", "ref": false, "lines": [
+        {"t": "Alle Jahre wieder"},
+        {"t": "kommt das Christuskind"},
+        {"t": "auf die Erde nieder,"},
+        {"t": "wo wir Menschen sind."}
+      ]},
+      {"label": "2.", "ref": false, "lines": [
+        {"t": "Kehrt mit seinem Segen"},
+        {"t": "ein in jedes Haus,"},
+        {"t": "geht auf allen Wegen"},
+        {"t": "mit uns ein und aus."}
+      ]}
+    ]
+  },
+  {
+    "nr": 10,
+    "title": "Am Weihnachtsbaum die Lichter brennen",
+    "type": "song",
+    "src": "Text: Hermann Kletke, 1841",
+    "credits": [["Text", "Hermann Kletke, 1841"], ["Melodie", "volkstümlich"]],
+    "origin": "Deutschland",
+    "year": 1841,
+    "fact": "Als das Lied entstand, war der Christbaum mit echten Kerzen in vielen Stuben noch eine ziemlich neue Mode – überall in Deutschland verbreitet hat er sich erst im 19. Jahrhundert. Und schaut mal auf Strophe 2: Kinder mit leuchtenden Augen, die Alten schauen himmelwärts – ein Familienporträt wie heute Abend.",
+    "emoji": "🎄🕯️🔥",
+    "verses": [
+      {"label": "1.", "ref": false, "lines": [
+        {"t": "Am Weihnachtsbaum die Lichter brennen,"},
+        {"t": "wie glänzt er festlich, lieb und mild,"},
+        {"t": "als spräch er: „Wollt in mir erkennen"},
+        {"t": "getreuer Hoffnung stilles Bild.“"}
+      ]},
+      {"label": "2.", "ref": false, "lines": [
+        {"t": "Die Kinder stehn mit hellen Blicken,"},
+        {"t": "das Auge lacht, es lacht das Herz;"},
+        {"t": "o fröhlich, seliges Entzücken!"},
+        {"t": "Die Alten schauen himmelwärts."}
+      ]}
+    ]
+  },
+  {
+    "nr": 11,
+    "title": "Deck the Halls",
+    "type": "tune",
+    "src": "Melodie: Wales, 16. Jh.",
+    "credits": [["Melodie", "walisisches Neujahrslied „Nos Galan“, 16. Jh."], ["Englischer Text", "Thomas Oliphant, 1862"]],
+    "origin": "Wales",
+    "fact": "Ursprünglich gar kein Weihnachts-, sondern ein Silvesterlied aus Wales. „Fa-la-la-la-la“ ist ein Unsinns-Refrain, wie man ihn aus alten Madrigalen kennt – perfekt zum Mitsummen, denn Text braucht man dafür keinen.",
+    "emoji": "🏛️🌿🌿🎶"
+  },
+  {
+    "nr": 12,
+    "title": "Leise rieselt der Schnee",
+    "type": "song",
+    "src": "Text: Eduard Ebel, 1895",
+    "credits": [["Text & Melodie", "Eduard Ebel, 1895"]],
+    "origin": "Westpreußen",
+    "year": 1895,
+    "fact": "Klingt uralt, ist aber vergleichsweise jung: 1895 gab es schon Telefon und Glühbirne. Text und Melodie stammen vom selben Mann, dem Pfarrer Eduard Ebel – bei Weihnachtsliedern ziemlich selten.",
+    "emoji": "🤫❄️❄️🏞️",
+    "verses": [
+      {"label": "1.", "ref": false, "lines": [
+        {"t": "Leise rieselt der Schnee,"},
+        {"t": "still und starr ruht der See,"},
+        {"t": "weihnachtlich glänzet der Wald:"},
+        {"t": "Freue dich, Christkind kommt bald!", "ref": true}
+      ]},
+      {"label": "2.", "ref": false, "lines": [
+        {"t": "In den Herzen ist’s warm,"},
+        {"t": "still schweigt Kummer und Harm,"},
+        {"t": "Sorge des Lebens verhallt:"},
+        {"t": "Freue dich, Christkind kommt bald!", "ref": true}
+      ]}
+    ]
+  },
+  {
+    "nr": 13,
+    "title": "Fröhliche Weihnacht überall",
+    "type": "song",
+    "src": "überliefert, 1880",
+    "credits": [["Text & Melodie", "überliefert, um 1880"]],
+    "origin": "unbekannt",
+    "fact": "Wer das Lied geschrieben hat, ist bis heute nicht sicher geklärt. Fest steht nur: Es beginnt mit dem Refrain. Also nicht lange warten – gleich laut einsteigen!",
+    "emoji": "😃🎄🌍",
+    "verses": [
+      {"label": "Ref.", "ref": true, "lines": [
+        {"t": "„Fröhliche Weihnacht überall!“,", "ref": true},
+        {"t": "tönet durch die Lüfte froher Schall.", "ref": true},
+        {"t": "Weihnachtston, Weihnachtsbaum,", "ref": true},
+        {"t": "Weihnachtsduft in jedem Raum!", "ref": true},
+        {"t": "„Fröhliche Weihnacht überall!“,", "ref": true},
+        {"t": "tönet durch die Lüfte froher Schall.", "ref": true}
+      ]},
+      {"label": "1.", "ref": false, "lines": [
+        {"t": "Darum alle stimmet"},
+        {"t": "in den Jubelton,"},
+        {"t": "denn es kommt das Licht der Welt"},
+        {"t": "von des Vaters Thron."},
+        {"t": "Refrain: „Fröhliche Weihnacht überall …“", "hint": true}
+      ]},
+      {"label": "2.", "ref": false, "lines": [
+        {"t": "Licht auf dunklem Wege,"},
+        {"t": "unser Licht bist du;"},
+        {"t": "denn du führst, die dir vertraun,"},
+        {"t": "ein zur sel’gen Ruh."},
+        {"t": "Refrain: „Fröhliche Weihnacht überall …“", "hint": true}
+      ]}
+    ]
+  },
+  {
+    "nr": 14,
+    "title": "Rudolph the Red-Nosed Reindeer",
+    "type": "tune",
+    "src": "Johnny Marks, 1949",
+    "credits": [["Musik & Text", "Johnny Marks, 1949"], ["Figur", "Robert L. May, 1939"]],
+    "origin": "USA",
+    "year": 1949,
+    "fact": "Rudolph wurde 1939 für ein Gratis-Malbuch der Kaufhauskette Montgomery Ward erfunden. Fast hätte er Rollo oder Reginald geheißen. Das Lied schrieb Mays Schwager Johnny Marks – mit Cowboy-Star Gene Autry wurde es ein Welthit.",
+    "emoji": "🦌🔴👃"
+  },
+  {
+    "nr": 15,
+    "title": "Tochter Zion, freue dich",
+    "type": "song",
+    "src": "Text: Friedrich Heinrich Ranke · Musik: G. F. Händel",
+    "credits": [["Text", "Friedrich Heinrich Ranke, um 1820"], ["Melodie", "Georg Friedrich Händel, um 1747"]],
+    "origin": "England · Deutschland",
+    "fact": "Die Melodie ist eigentlich ein Siegeschor für einen heimkehrenden Helden („See, the conqu’ring hero comes“) aus Händels Oratorien „Joshua“ und „Judas Maccabaeus“. Beethoven schrieb Variationen darüber, und in England singt man sie als Osterlied „Thine Be the Glory“.",
+    "emoji": "👧⛰️😃👑",
+    "verses": [
+      {"label": "1.", "ref": false, "lines": [
+        {"t": "Tochter Zion, freue dich,"},
+        {"t": "jauchze laut, Jerusalem!"},
+        {"t": "Sieh, dein König kommt zu dir,"},
+        {"t": "ja, er kommt, der Friedefürst."},
+        {"t": "Tochter Zion, freue dich,"},
+        {"t": "jauchze laut, Jerusalem!"}
+      ]},
+      {"label": "2.", "ref": false, "lines": [
+        {"t": "Hosianna, Davids Sohn,"},
+        {"t": "sei gesegnet deinem Volk!"},
+        {"t": "Gründe nun dein ewges Reich,"},
+        {"t": "Hosianna in der Höh!"},
+        {"t": "Hosianna, Davids Sohn,"},
+        {"t": "sei gesegnet deinem Volk!"}
+      ]}
+    ]
+  },
+  {
+    "nr": 16,
+    "title": "Vom Himmel hoch, da komm ich her",
+    "type": "song",
+    "src": "Text: Martin Luther, 1535",
+    "credits": [["Text", "Martin Luther, 1535"], ["Melodie", "Martin Luther, 1539"]],
+    "origin": "Wittenberg",
+    "year": 1535,
+    "fact": "Luther schrieb das Lied der Überlieferung nach für die Weihnachtsfeier mit seinen eigenen Kindern – als kleines Krippenspiel. Das Original hat 15 Strophen! Heute sind es zwei. Ihr dürft also entspannt bleiben.",
+    "emoji": "☁️⬆️👼🗣️",
+    "verses": [
+      {"label": "1.", "ref": false, "lines": [
+        {"t": "Vom Himmel hoch, da komm ich her,"},
+        {"t": "ich bring euch gute neue Mär;"},
+        {"t": "der guten Mär bring ich so viel,"},
+        {"t": "davon ich singn und sagen will."}
+      ]},
+      {"label": "2.", "ref": false, "lines": [
+        {"t": "Euch ist ein Kindlein heut geborn"},
+        {"t": "von einer Jungfrau auserkorn,"},
+        {"t": "ein Kindelein so zart und fein,"},
+        {"t": "das soll eu’r Freud und Wonne sein."}
+      ]}
+    ]
+  },
+  {
+    "nr": 17,
+    "title": "Es ist ein Ros entsprungen",
+    "type": "song",
+    "src": "Text: Köln 1599 · Satz: Michael Praetorius, 1609",
+    "credits": [["Text", "Köln, 1599"], ["Satz", "Michael Praetorius, 1609"]],
+    "origin": "Rheinland",
+    "year": 1599,
+    "fact": "Mit der „Ros“ war ursprünglich wohl ein „Reis“ gemeint – ein junger Trieb. Dahinter steckt eine Prophezeiung aus dem Buch Jesaja: Aus dem Stamm Isais (Jesse), des Vaters von König David, wächst ein neuer Spross.",
+    "emoji": "🌹🌱❄️🌙",
+    "verses": [
+      {"label": "1.", "ref": false, "lines": [
+        {"t": "Es ist ein Ros entsprungen"},
+        {"t": "aus einer Wurzel zart,"},
+        {"t": "wie uns die Alten sungen,"},
+        {"t": "von Jesse kam die Art"},
+        {"t": "und hat ein Blümlein bracht"},
+        {"t": "mitten im kalten Winter,"},
+        {"t": "wohl zu der halben Nacht."}
+      ]},
+      {"label": "2.", "ref": false, "lines": [
+        {"t": "Das Röslein, das ich meine,"},
+        {"t": "davon Jesaja sagt,"},
+        {"t": "hat uns gebracht alleine"},
+        {"t": "Marie, die reine Magd."},
+        {"t": "Aus Gottes ewgem Rat"},
+        {"t": "hat sie ein Kind geboren"},
+        {"t": "wohl zu der halben Nacht."}
+      ]}
+    ]
+  },
+  {
+    "nr": 18,
+    "title": "Hark! The Herald Angels Sing",
+    "type": "tune",
+    "src": "Text: Charles Wesley · Musik: Felix Mendelssohn Bartholdy",
+    "credits": [["Text", "Charles Wesley, 1739"], ["Melodie", "Felix Mendelssohn Bartholdy, 1840"]],
+    "origin": "England · Deutschland",
+    "fact": "Mendelssohn komponierte die Melodie für ein Fest zum 400-jährigen Jubiläum von Gutenbergs Buchdruck – und meinte sogar, sie passe nicht zu geistlichen Texten. 15 Jahre später kam sie trotzdem mit Wesleys Weihnachtstext zusammen. Heute einer der beliebtesten Carols Englands.",
+    "emoji": "👂👼📯🎶"
+  },
+  {
+    "nr": 19,
+    "title": "Jingle Bells",
+    "type": "tune",
+    "src": "James Lord Pierpont, 1857",
+    "credits": [["Musik & Text", "James Lord Pierpont, 1857"]],
+    "origin": "USA",
+    "year": 1857,
+    "fact": "Weihnachten kommt im ganzen Lied nicht vor – es geht um ein flottes Schlittenrennen (Originaltitel: „One Horse Open Sleigh“). Dafür war es 1965 das erste Lied, das im Weltraum gespielt wurde: Die Gemini-6-Astronauten hatten heimlich eine Mundharmonika und Glöckchen dabei.",
+    "emoji": "🛷🐴🔔🔔"
+  },
+  {
+    "nr": 20,
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "type": "tune",
+    "src": "Sammy Cahn & Jule Styne, 1945",
+    "credits": [["Text", "Sammy Cahn, 1945"], ["Musik", "Jule Styne, 1945"]],
+    "origin": "USA",
+    "year": 1945,
+    "fact": "Geschrieben im Juli 1945 – an einem brütend heißen Tag in Hollywood. Die beiden haben sich den Schnee einfach herbeigeträumt. Das Wort „Weihnachten“ kommt im ganzen Lied nicht vor.",
+    "emoji": "🙏❄️❄️❄️"
+  },
+  {
+    "nr": 21,
+    "title": "Winter Wonderland",
+    "type": "tune",
+    "src": "Felix Bernard & Richard B. Smith, 1934",
+    "credits": [["Musik", "Felix Bernard, 1934"], ["Text", "Richard B. Smith, 1934"]],
+    "origin": "USA",
+    "year": 1934,
+    "fact": "Richard Smith schrieb den Text, als er wegen Tuberkulose im Sanatorium lag – inspiriert vom verschneiten Park seiner Heimatstadt Honesdale in Pennsylvania. Und „Parson Brown“, der Pfarrer im Lied, ist in Wahrheit ein Schneemann.",
+    "emoji": "❄️🌍✨⛄"
+  },
+  {
+    "nr": 22,
+    "title": "O du fröhliche",
+    "type": "song",
+    "finale": true,
+    "src": "Text: Johannes Daniel Falk, 1816 · Heinrich Holzschuher, 1829",
+    "credits": [["Text", "Johannes Daniel Falk, 1816 · Heinrich Holzschuher, 1829"], ["Melodie", "sizilianisches Marienlied „O sanctissima“"]],
+    "origin": "Weimar · Sizilien",
+    "year": 1816,
+    "fact": "Falk verlor 1813 vier seiner Kinder an Typhus und gründete daraufhin in Weimar ein Heim für Waisenkinder. Für sie schrieb er dieses Lied – ursprünglich für gleich drei Feste: Weihnachten, Ostern und Pfingsten. Heinrich Holzschuher machte daraus 1829 ein reines Weihnachtslied.",
+    "emoji": "😊😇🎄🙌",
+    "verses": [
+      {"label": "1.", "ref": false, "lines": [
+        {"t": "O du fröhliche, o du selige,"},
+        {"t": "gnadenbringende Weihnachtszeit!"},
+        {"t": "Welt ging verloren,"},
+        {"t": "Christ ist geboren:"},
+        {"t": "Freue, freue dich, o Christenheit!", "ref": true}
+      ]},
+      {"label": "2.", "ref": false, "lines": [
+        {"t": "O du fröhliche, o du selige,"},
+        {"t": "gnadenbringende Weihnachtszeit!"},
+        {"t": "Christ ist erschienen,"},
+        {"t": "uns zu versühnen:"},
+        {"t": "Freue, freue dich, o Christenheit!", "ref": true}
+      ]},
+      {"label": "3.", "ref": false, "lines": [
+        {"t": "O du fröhliche, o du selige,"},
+        {"t": "gnadenbringende Weihnachtszeit!"},
+        {"t": "Himmlische Heere"},
+        {"t": "jauchzen dir Ehre:"},
+        {"t": "Freue, freue dich, o Christenheit!", "ref": true}
+      ]}
+    ]
+  }
+]
